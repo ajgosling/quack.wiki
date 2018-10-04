@@ -30,7 +30,7 @@ column name     | data type | details
 `channel_id`      | integer   | not null, indexed, foreign key
 `user_id`         | integer   | not null, indexed, foreign key
 
-[channel_id, user_id] unique
+****[channel_id, user_id] unique****
 --- 
 
 ## **Message**
