@@ -1,12 +1,46 @@
-SCHEMA
 
-## `users`
+
+## **Users**
 column name     | data type | details
 ----------------|-----------|-----------------------
-`id `             | integer   | not null, primary key
-`username  `      | string    | not null, indexed, unique
+`id`              | integer   | not null, primary key
+`username`        | string    | not null, indexed, unique
 `password_digest` | string    | not null
 `session_token`   | string    | not null, indexed, unique
 
 --- 
+
+## **Channels**
+column name     | data type | details
+----------------|-----------|-----------------------
+`id`              | integer   | not null, primary key
+`name`            | string    | not null
+`description`     | text      | 
+`private`         | boolean   | not null, default false
+`is_direct`       | boolean   | not null
+`private`         | boolean   | not null, default false
+`creator_id`      | integer   | not null, indexed, foreign key
+
+--- 
+
+## **Subscription**
+column name     | data type | details
+----------------|-----------|-----------------------
+`id`              | integer   | not null, primary key
+`channel_id`      | integer   | not null, indexed, foreign key
+`user_id`         | integer   | not null, indexed, foreign key
+
+[channel_id, user_id] unique
+--- 
+
+## **Message**
+column name     | data type | details
+----------------|-----------|-----------------------
+`id`              | integer   | not null, primary key
+`body`            | text      | not null
+`channel_id`      | integer   | not null, indexed, foreign key
+`author_id`       | integer   | not null, indexed, foreign key
+
+--- 
+
 
