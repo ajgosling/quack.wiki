@@ -1,5 +1,5 @@
 Welcome to the FullStackProject wiki!
-
+```js
 {
   entities: {
     chirps: {
@@ -48,3 +48,4 @@ Welcome to the FullStackProject wiki!
   },
   session: { currentUserId: 25 }
 }
+```
