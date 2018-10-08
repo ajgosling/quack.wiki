@@ -1,13 +1,4 @@
-# Frontend Routes
-* `/` - Homepage
-* `/signup` - Sign Up
-* `/login` - Login
-* `/channel/:channelId` - Channel display page
-* `/:channelId/info` - Channel display page with info
-
-# Backend Routes
-
-## Home
+# Home
 
 * `GET /` - Homepage
 
