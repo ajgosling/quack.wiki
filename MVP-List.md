@@ -25,6 +25,5 @@
    * Adequate and appropriate seeds to demonstrate the feature
 
 * **Bonus Features**
-   * Reply to messages
    * Channel Sidebar
    * User Search
