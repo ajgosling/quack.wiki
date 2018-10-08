@@ -5,5 +5,5 @@ Welcome to the Quack wiki!
 + [MVP List](mvp-list)
 + [Database Schema](schema)
 + [Sample State](state)
-+ [Frontend Routes and Component Hierarchy](Frontend Routes)
++ [Frontend Routes](Frontend Routes)
 + [Backend Routes](Backend Routes)
