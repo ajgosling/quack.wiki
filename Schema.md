@@ -22,7 +22,7 @@ column name     | data type | details
 `private`         | boolean   | not null, default false
 `creator_id`      | integer   | not null, indexed, foreign key
 
-   * FOREIGN_KEY creator_id references users
+* Channel belongs to User
 --- 
 
 ## **Subscription**
@@ -32,7 +32,10 @@ column name     | data type | details
 `channel_id`      | integer   | not null, indexed, foreign key
 `user_id`         | integer   | not null, indexed, foreign key
 
-****[channel_id, user_id] unique****
+* Subscription belongs to Channel
+* Subscription belongs to User
+
+* [channel_id, user_id] unique
 --- 
 
 ## **Message**
@@ -43,6 +46,8 @@ column name     | data type | details
 `channel_id`      | integer   | not null, indexed, foreign key
 `author_id`       | integer   | not null, indexed, foreign key
 
+* Message belongs to Channel
+* Message belongs to User
 --- 
 
 
