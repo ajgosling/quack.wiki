@@ -1,5 +1,10 @@
 # Minimum Viable Product
- 
+ * **User Auth**
+   * New account creation, login, and guest/demo login
+* **Production README**
+   * A production README (NB: check out the sample production README -- you'll write this later)
+* **Heroku**
+   * Hosting on Heroku
 * **Channels**
    * Users can create, join, and leave channels
    * Adequate styling
