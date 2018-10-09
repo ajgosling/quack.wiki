@@ -1,6 +1,8 @@
-# Home
+# HTML
 
 * `GET /` - Homepage
+
+# API Endpoints
 
 ## users
 * `GET /api/users` - returns all users information (user search)
