@@ -47,6 +47,7 @@ column name     | data type | details
 `author_id`       | integer   | not null, indexed, foreign key
 
 * Message belongs to Channel
+
 * Message belongs to User
 --- 
 
