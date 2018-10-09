@@ -22,6 +22,7 @@ column name     | data type | details
 `private`         | boolean   | not null, default false
 `creator_id`      | integer   | not null, indexed, foreign key
 
+   * FOREIGN_KEY creator_id references users
 --- 
 
 ## **Subscription**
