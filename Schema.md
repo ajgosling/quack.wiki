@@ -25,7 +25,7 @@ column name     | data type | details
 * Channel belongs to User
 --- 
 
-## **`Subscription`**
+## **`Subscriptions`**
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
@@ -38,7 +38,7 @@ column name     | data type | details
 * [channel_id, user_id] unique
 --- 
 
-## **`Message`**
+## **`Messages`**
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
