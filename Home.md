@@ -1,5 +1,7 @@
 Welcome to the Quack wiki!
 
+[Live Site](slack.com)
+
 # Quack Proposal
 + [MVP List](mvp-list)
 + [Database Schema](schema)
@@ -8,7 +10,6 @@ Welcome to the Quack wiki!
 + [Frontend Routes](frontend-routes)
 + [Component Hierarchy](component-hierarchy)
 + [Wireframes](wireframes)
-
 
 
 
