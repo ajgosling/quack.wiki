@@ -1,3 +1,9 @@
+* Root
+   * App
+      * Main Component
+
+
+
 * `/` - Homepage
 * `/signup` - Sign Up page
 * `/login` - Login page
