@@ -1,6 +1,6 @@
 
 
-## **Users**
+## **`Users`**
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
@@ -11,7 +11,7 @@ column name     | data type | details
 
 --- 
 
-## **Channels**
+## **`Channels`**
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
