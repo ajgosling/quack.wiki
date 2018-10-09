@@ -1,5 +1,5 @@
 # Minimum Viable Product
-1.  **User Auth**
+1. **User Auth**
    * New account creation, login, and guest/demo login
    * EST 1 day
 2. **Production README**
