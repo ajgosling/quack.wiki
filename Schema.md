@@ -17,7 +17,6 @@ column name     | data type | details
 `id`              | integer   | not null, primary key
 `title`           | string    | not null
 `description`     | text      | 
-`private`         | boolean   | not null, default false
 `is_direct`       | boolean   | not null
 `private`         | boolean   | not null, default false
 `creator_id`      | integer   | not null, indexed, foreign key
