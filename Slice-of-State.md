@@ -7,18 +7,21 @@
         name: "Ravenclaw House",
         directMessageChannel: "false",
         author_id: 1,
+        members: [1, 2, 3]
       },
       2: {
         id: 2,
         name: "Winterfell",
         directMessageChannel: "false",
         author_id: 2,
+        members: [2, 3]
       },
       3: {
         id: 3,
         name: undefined,
         directMessageChannel: "true",
         author_id: 2,
+        members: [1, 2]
       }
     }
     messages: {
@@ -62,25 +65,6 @@
         id: 2,
         username: "Maverick",
       }
-    }
-  },
-    subscriptions: {
-      1: {
-        userId: 1,
-        channelId: 1,       
-      },
-      2: {
-        userId: 2,
-        channelId: 1,       
-      },
-      3: {
-        userId: 1,
-        channelId: 2,       
-      },
-      4: {
-        userId: 2,
-        channelId: 3,       
-      },
     }
   },
   ui: {
