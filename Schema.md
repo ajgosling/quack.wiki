@@ -15,7 +15,7 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
-`name`            | string    | not null
+`title`           | string    | not null
 `description`     | text      | 
 `private`         | boolean   | not null, default false
 `is_direct`       | boolean   | not null
