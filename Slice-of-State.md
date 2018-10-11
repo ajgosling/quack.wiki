@@ -6,21 +6,21 @@
         id: 1,
         name: "Ravenclaw House",
         directMessageChannel: "false",
-        author_id: 1,
+        creatorId: 1,
         members: [1, 2, 3]
       },
       2: {
         id: 2,
         name: "Winterfell",
         directMessageChannel: "false",
-        author_id: 2,
+        creatorId: 2,
         members: [2, 3]
       },
       3: {
         id: 3,
         name: undefined,
         directMessageChannel: "true",
-        author_id: 2,
+        creatorId: 2,
         members: [1, 2]
       }
     }
