@@ -4,21 +4,21 @@
     channels: {
       1: {
         id: 1,
-        name: "Ravenclaw House",
+        title: "Ravenclaw House",
         directMessageChannel: "false",
         creatorId: 1,
         members: [1, 2, 3]
       },
       2: {
         id: 2,
-        name: "Winterfell",
+        title: "Winterfell",
         directMessageChannel: "false",
         creatorId: 2,
         members: [2, 3]
       },
       3: {
         id: 3,
-        name: undefined,
+        title: undefined,
         directMessageChannel: "true",
         creatorId: 2,
         members: [1, 2]
