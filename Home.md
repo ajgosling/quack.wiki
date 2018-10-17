@@ -8,8 +8,7 @@ Welcome to the Quack wiki!
 + [Sample State](Slice-of-State)
 + [Backend Routes](backend-routes)
 + [Frontend Routes](frontend-routes)
-+ [Component Hierarchy](component-hierarchy)
-+ [Wireframes](wireframes)
+
 
 
 
