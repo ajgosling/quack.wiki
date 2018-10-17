@@ -1,6 +1,6 @@
 Welcome to the Quack wiki!
 
-[Live Site](slack.com)
+[Live Site](https://quack-chat.herokuapp.com/)
 
 # Quack Proposal
 + [MVP List](mvp-list)
